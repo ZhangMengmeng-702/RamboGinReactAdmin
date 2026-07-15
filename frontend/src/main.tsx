@@ -1,17 +1,18 @@
 import React from 'react'
 import ReactDOM from 'react-dom/client'
-import Layout from './components/Layout'
-import Dashboard from './pages/Dashboard'
-import './styles/theme.css'
+import { MainLayout } from './layouts'
+import DashboardPage from './pages/dashboard'
+import { applyTheme } from './theme'
+import './theme/base.css'
 
-// 暂时直接渲染仪表盘页面，后续接入路由
-const App: React.FC = () => {
-  return (
-    <Layout>
-      <Dashboard />
-    </Layout>
-  )
-}
+// 应用默认主题
+applyTheme('cyber-purple')
+
+const App: React.FC = () => (
+  <MainLayout>
+    <DashboardPage />
+  </MainLayout>
+)
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
