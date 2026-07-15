@@ -1,0 +1,76 @@
+/* ====================================
+   如意国风科技紫 - 主题系统
+   国风典雅 × 科技紫韵
+   ==================================== */
+
+:root {
+  /* 主色调 - 国风科技紫 */
+  --color-primary: #6C3FA5;
+  --color-primary-light: #8B5CF6;
+  --color-primary-dark: #4C2A7A;
+  --color-primary-bg: rgba(108, 63, 165, 0.08);
+  --color-primary-gradient: linear-gradient(135deg, #6C3FA5 0%, #8B5CF6 100%);
+
+  /* 辅助色 - 国风点缀 */
+  --color-gold: #D4A84B;
+  --color-jade: #5B8C6F;
+  --color-ink: #2D2B3D;
+
+  /* 中性色 */
+  --color-bg: #F5F3F8;
+  --color-bg-dark: #1E1B2E;
+  --color-bg-card: #FFFFFF;
+  --color-border: #E8E4F0;
+  --color-text: #2D2B3D;
+  --color-text-secondary: #8A86A0;
+  --color-text-light: #B8B4CC;
+
+  /* 布局尺寸 */
+  --header-height: 64px;
+  --sidebar-width: 240px;
+
+  /* 阴影 */
+  --shadow-sm: 0 1px 3px rgba(108, 63, 165, 0.08);
+  --shadow-md: 0 4px 12px rgba(108, 63, 165, 0.12);
+  --shadow-lg: 0 8px 24px rgba(108, 63, 165, 0.16);
+
+  /* 圆角 - 国风圆润 */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+}
+
+/* 全局滚动条 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary-light);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+/* 全局样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  color: var(--color-text);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+}
